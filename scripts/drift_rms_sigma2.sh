@@ -1,5 +1,5 @@
 #!/bin/bash
-#PBS -N rms_thetao
+#PBS -N drift_rms_sigma2
 #PBS -A NCGD0011
 #PBS -l select=1:ncpus=1:mem=10GB
 #PBS -l walltime=02:00:00
@@ -9,4 +9,4 @@
 module load conda
 conda activate mom6-tools
 
-mom6-tools_drift diag_config.yml thetao --rms -nw 12
+mom6-tools_drift diag_config.yml sigma2 --drift --rms -nw 12

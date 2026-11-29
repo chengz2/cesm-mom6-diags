@@ -130,10 +130,9 @@ This runs `run_scripts.sh`, which submits the following PBS jobs to Casper:
 | `equatorial.sh` | Equatorial diagnostics |
 | `ts_levels.sh` | T/S at depth levels |
 | `stats.sh` | Global ocean statistics |
-| `drift_thetao.sh` | Temperature drift |
-| `rms_thetao.sh` | Temperature RMS error |
-| `drift_so.sh` | Salinity drift |
-| `rms_so.sh` | Salinity RMS error |
+| `drift_rms_thetao.sh` | Temperature drift and RMS error |
+| `drift_rms_so.sh` | Salinity drift and RMS error |
+| `drift_rms_sigma2.sh` | Potential density (sigma-2) drift and RMS error |
 | `tao.sh` | TAO mooring diagnostics |
 | `dwbc.sh` | Deep western boundary current |
 
@@ -160,7 +159,7 @@ This submits `notebooks/run_notebooks.sh` to Casper, which:
 
 | Notebook | Description |
 |---|---|
-| `ts_biases.ipynb` | Temperature and salinity biases |
+| `ts_biases.ipynb` | Temperature, salinity and sigma-2 biases |
 | `moc.ipynb` | Meridional overturning circulation |
 | `pht.ipynb` | Poleward heat transport |
 | `mld.ipynb` | Mixed layer depth |

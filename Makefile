@@ -10,8 +10,8 @@ all: diags
 
 .PHONY: diags
 diags: dwbc climo_native climo_z basin_reductions moc moc_sigma2 pht aaiw_pv \
-       enso transports surface equatorial ts_levels stats drift_thetao \
-       rms_thetao drift_so rms_so tao zonal_means
+       enso transports surface equatorial ts_levels stats drift_rms_thetao \
+       drift_rms_so drift_rms_sigma2 tao zonal_means
 
 .PHONY: dwbc
 dwbc:
@@ -69,21 +69,17 @@ ts_levels:
 stats:
 	qsub scripts/stats.sh
 
-.PHONY: drift_thetao
-drift_thetao:
-	qsub scripts/drift_thetao.sh
+.PHONY: drift_rms_thetao
+drift_rms_thetao:
+	qsub scripts/drift_rms_thetao.sh
 
-.PHONY: rms_thetao
-rms_thetao:
-	qsub scripts/rms_thetao.sh
+.PHONY: drift_rms_so
+drift_rms_so:
+	qsub scripts/drift_rms_so.sh
 
-.PHONY: drift_so
-drift_so:
-	qsub scripts/drift_so.sh
-
-.PHONY: rms_so
-rms_so:
-	qsub scripts/rms_so.sh
+.PHONY: drift_rms_sigma2
+drift_rms_sigma2:
+	qsub scripts/drift_rms_sigma2.sh
 
 .PHONY: tao
 tao:
