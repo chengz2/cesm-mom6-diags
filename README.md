@@ -165,7 +165,7 @@ This submits `notebooks/run_notebooks.sh` to Casper, which:
 | `mld.ipynb` | Mixed layer depth |
 | `bld.ipynb` | Boundary layer depth |
 | `transports.ipynb` | Volume transports |
-| `acc.ipynb` | Drake Passage transport over Southern Ocean sigma-2 drift |
+| `acc.ipynb` | Drake Passage transport with Southern Ocean temperature, salinity and sigma-2 drift |
 | `equatorial.ipynb` | Equatorial sections |
 | `ocean_stats.ipynb` | Global ocean statistics |
 | `enso.ipynb` | ENSO |
